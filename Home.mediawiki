@@ -9,7 +9,7 @@ Welcome to the student_sotaro0214 wiki!
 '''E-mail''': sotaro.hirai@mail.utoronto.ca
 
 =Journal Entries=
-[[Journal Entry 1]]: Plagiarism and Academic Integrity
+[[Journal Entry 1]]: Plagiarism and Academic Integrity<br>
 [[Journal Entry 2]]: Introduction to Docker
 =Insights=
 
