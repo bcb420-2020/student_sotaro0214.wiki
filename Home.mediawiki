@@ -8,4 +8,4 @@ Welcome to the student_sotaro0214 wiki!
 '''Course Repo''': https://github.com/bcb420-2020/student_sotaro0214<br>
 
 =Journal Entries=
-[[Journal Entry 1]]
+[[Journal Entry 1]]: Introduction to Docker
