@@ -9,4 +9,3 @@ Welcome to the student_sotaro0214 wiki!
 
 =Journal Entries=
 [[Journal Entry 1]]
-Journal Entry 1: https://github.com/bcb420-2020/student_sotaro0214/wiki/Journal_Entry_1
