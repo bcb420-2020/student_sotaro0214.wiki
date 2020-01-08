@@ -6,6 +6,7 @@ Welcome to the student_sotaro0214 wiki!
 '''Majors and Minors''': Bioinformatics, Immunology, and Computer Science<br>
 '''GitHub Handle''': sotaro0214<br>
 '''Course Repo''': https://github.com/bcb420-2020/student_sotaro0214<br>
+'''E-mail''': sotaro.hirai@mail.utoronto.ca
 
 =Journal Entries=
 [[Journal Entry 1]]: Introduction to Docker
