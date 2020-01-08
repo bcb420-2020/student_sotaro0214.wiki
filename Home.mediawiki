@@ -11,3 +11,5 @@ Welcome to the student_sotaro0214 wiki!
 [[Journal Entry 1]]: Introduction to Docker
 
 =Insights=
+
+{{CC-BY}}
