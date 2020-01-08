@@ -1,0 +1,9 @@
+Welcome to the student_sotaro0214 wiki!
+=My Background Info=
+'''Name''': Sotaro Hirai<br>
+'''Year''': 4th Year<br>
+'''Majors and Minors''': Bioinformatics, Immunology, and Computer Science<br>
+'''GitHub Handle''': sotaro0214<br>
+'''Course Repo''': https://github.com/bcb420-2020/student_sotaro0214<br>
+
+=Journal Entries=
