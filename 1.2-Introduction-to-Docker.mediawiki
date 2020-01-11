@@ -2,15 +2,34 @@
 Install Docker and introduction on how to create an image and container.
 
 ==Estimated Duration==
-Estimate: 30 min
-Actual: x min
+Estimate: 30 min<br>
+Actual: 60 min (most of the time waiting for installation to finish, but ended up stuck)
 
 ==Procedure==
 ===Installation===
 * Downloaded and installed Docker Toolbox from the website, following instructions carefully.
 ** https://docs.docker.com/toolbox/toolbox_install_windows/
 * Typed command: 'docker run hello-world' into the terminal to make sure Docker was installed successfully.
+
 ===Creating Image and Container on Docker===
+* The procedures below are based on: https://docker-curriculum.com/#webapps-with-docker, authored by Prakhar Srivastav.
+* Created new directory for project.
+** Documents/BCB420/initial_assignment
 * Opened Docker Quickstart Terminal
-* Pulled Busybox for container.
-** 'git pull busybox'
+* Using the Dockerfile posted on the course github, built an image.
+** Placed the Dockerfile into the initial_assignment directory.
+** Command: 'docker build ./'
+** Removed file extension from Dockerfile.txt because Docker won't be able to recognize the Dockerfile for docker build.
+
+==Result==
+* Successfully downloaded and installed docker.
+* docker build is stuck at installation for 'R.oo' and did not proceed or terminate.
+
+==Conclusion==
+In conclusion, Docker was properly installed and was verified using a default docker run command. An image was attempted to be created based on the Dockerfile on the course github, which took a lot of time, but was not successful. Therefore, the container was also not built properly.
+
+==Outlook for next tasks==
+* Fix problem with creating image and it being stuck at 'R.oo' installation stage.
+* Try to build a different image with different versions.
+* Try to run rstudio via localhost, as shown during lecture.
+** Use Rocker: https://www.rocker-project.org/
