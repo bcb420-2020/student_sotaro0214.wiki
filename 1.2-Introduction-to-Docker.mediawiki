@@ -1,0 +1,16 @@
+==Objective==
+Install Docker and introduction on how to create an image and container.
+
+==Estimated Duration==
+Estimate: 30 min
+Actual: x min
+
+==Procedure==
+===Installation===
+* Downloaded and installed Docker Toolbox from the website, following instructions carefully.
+** https://docs.docker.com/toolbox/toolbox_install_windows/
+* Typed command: 'docker run hello-world' into the terminal to make sure Docker was installed successfully.
+===Creating Image and Container on Docker===
+* Opened Docker Quickstart Terminal
+* Pulled Busybox for container.
+** 'git pull busybox'
