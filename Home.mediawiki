@@ -1,4 +1,4 @@
-Welcome to the student_sotaro0214 wiki!
+Welcome to the student_sotaro0214's wiki!
 
 =My Background Info=
 '''Name''': Sotaro Hirai<br>
@@ -12,6 +12,8 @@ Welcome to the student_sotaro0214 wiki!
 ==Course Prep Series==
 [[1.2 Introduction to Docker]] <br>
 [[1.1 Plagiarism and Academic Integrity]]
+
+==R Basics Series==
+
 =Insights!=
 
-{{CC-BY}}
