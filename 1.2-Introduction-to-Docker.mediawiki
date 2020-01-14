@@ -1,11 +1,17 @@
 ==Objective==
-Install Docker and introduction on how to create an image and container.
+Install Docker and introduction on how to create an image and container. Also, familiarize with using wiki editing 
 
 ==Estimated Duration==
 Estimate: 30 min<br>
 Actual: 60 min (most of the time waiting for installation to finish, but ended up stuck)
 
+==Material Followed==
+Steipe, B. (2017 Aug 15). Chapter 2 Wiki - Editing[Lecture Note]. Retrieved from: https://bcb420-2020.github.io/General_course_prep/wiki.html. 
+
 ==Procedure==
+===Wiki Editing===
+* Completed tasks highlighted in material followed and created my wiki main page.
+
 ===Installation===
 * Downloaded and installed Docker Toolbox from the website, following instructions carefully.
 ** https://docs.docker.com/toolbox/toolbox_install_windows/
