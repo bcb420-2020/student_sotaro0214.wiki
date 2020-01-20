@@ -15,5 +15,6 @@ Welcome to the student_sotaro0214's wiki!
 
 ==R Basics Series==
 [[2.1 Installing R and Rstudio]]<br>
+[[2.2 Set up R to work with it]]<br>
 =Insights!=
 
