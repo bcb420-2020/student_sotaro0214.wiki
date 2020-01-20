@@ -3,7 +3,7 @@ Familiarize myself with ways to set up R.
 
 ==Estimated Duration==
 Estimate: 20 min<br>
-Actual:  min 
+Actual: 40 min 
 
 ==Material Followed==
 Steipe, B. (2017 Aug 5). Chapter 3 Setup R to work with it[Lecture Note]. Retrieved from: https://bcb420-2020.github.io/R_basics/r-setup.html.
