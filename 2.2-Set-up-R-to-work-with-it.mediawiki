@@ -1,0 +1,55 @@
+==Objective==
+Familiarize myself with ways to set up R.
+
+==Estimated Duration==
+Estimate: 20 min<br>
+Actual:  min 
+
+==Material Followed==
+Steipe, B. (2017 Aug 5). Chapter 3 Setup R to work with it[Lecture Note]. Retrieved from: https://bcb420-2020.github.io/R_basics/r-setup.html.
+
+==Procedure==
+* Read through the notes.
+===Task 5===
+* Read about git version control in R<sup>1</sup>
+* Read through the tasks outlined in the instructions from the files pulled from git.
+===Task 6===
+* Worked through the tasks outlined.
+===Task 7===
+* Worked through the tasks outlined.
+
+==Result==
+* When using paths and directories in R (for Windows), must refer to it like this:
+** "C:/Users/Name/Documents/BCB420" (with quotation marks)
+* getwd() gets the current working directory and R assumes this path.
+** setwd() to set current working directory
+* .Rprofile files help with setting up working directories, libraries, constants, and functions.
+** These are executed at start up and must be placed in the home directory.
+** Basically an R file that is automatically executed RStudio is opened.
+* All variables and data produced during an R session is saved in the Workspace.
+** Can save this for the next session.
+** Not a good idea if this overlaps with any objects or variables in the startup script.
+*** A corrupted version could overwrite.
+*** Only work from scripts and write scripts so that those objects are easily recreated, explicitly.
+*** Use save() if any data is too large to be created every time.
+===Task 5===
+* Git and RStudio already set up previously.
+* Also set up Git for the rocker instance created on my computer.
+* Pulled instruction files from https://github.com/hyginn/R_Exercise-BasicSetup on git.
+===Task 6===
+* Used getwd() to look at the current working directory in rocker instance.
+** "/home/rstudio/R_Exercise-BasicSetup"
+* Used setwd() to set the working directory as another directory.
+** "/home/rstudio"
+** For the rocker instance, the Windows style of "C:/Users/...." does not work so just use "/home/....".
+===Task 7===
+* Located the .Rprofile for this course and looked at the structure.
+
+==Conclusion==
+In conclusion, I have learned how to set up R and RStudio to use it conveniently. Moreover, I have familiarized myself with version control for easily managing files and ways to manage any data created during an R session.
+
+==Outlook for next tasks==
+* Apply things I have learned to manage my assignments and make sure to use save() in order to keep any data I retrieved from analyses.
+
+==Reference==
+1. Stephens, N. (December 19 2019). Version Control with Git and SVN. Retrieved from: https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN
