@@ -14,6 +14,6 @@ Welcome to the student_sotaro0214's wiki!
 [[1.1 Plagiarism and Academic Integrity]]
 
 ==R Basics Series==
-
+[[2.1 Installing R and Rstudio]]<br>
 =Insights!=
 
