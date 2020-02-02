@@ -9,6 +9,9 @@ Welcome to the student_sotaro0214's wiki!
 '''E-mail''': sotaro.hirai@mail.utoronto.ca
 
 =Journal Entries=
+==Differential Expression Analysis==
+[[3.1 Loading GEO data and Preparation for Analysis]] <br>
+
 ==Course Prep Series==
 [[1.2 Introduction to Docker]] <br>
 [[1.1 Plagiarism and Academic Integrity]]
