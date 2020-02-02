@@ -19,8 +19,13 @@ Isserlin, R. (2020 Jan 28). Lecture 4 - Exploring the data and basics of Normali
 (Image used is retrieved from instructor Ruth Isserlin's docker hub:
 https://hub.docker.com/r/risserlin/bcb420-base-image)
 ===Data Retrieval===
-* Completed tasks highlighted in material followed and created my wiki main page.
-
+* Using Biobase and GEOquery to retrieve GEOdata from GSE94335.
+** R code used is adapted from Dr.Steipe's RPR exercises associated with the notes.
+* What is the data about?
+** Transcriptome of airway smooth muscle (ASM) cells after glucocorticoid stimulation on fatal asthma and non-asthma individuals.
+** Control is a vehicle control where DMSO is used instead of glucocorticoid.
+** Glucocorticoid is a common medication for asthma, but at times, the treatment does not work.
+** In order to understand the physiological basis, the authors wanted to observe the differences between transcriptomic profiles of ASM in asthma and non-asthma individuals.
 ===Installation===
 * Downloaded and installed Docker Toolbox from the website, following instructions carefully.
 ** https://docs.docker.com/toolbox/toolbox_install_windows/
