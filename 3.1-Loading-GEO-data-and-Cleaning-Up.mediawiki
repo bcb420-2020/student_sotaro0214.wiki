@@ -29,7 +29,7 @@ https://hub.docker.com/r/risserlin/bcb420-base-image)
 ** They found that upon KLF-1 induction, 3 secreted factors are involved in the production of RBCs in EI.
 *** ANGPTL7, IL-33 and SERPINB2
 
-==Data Cleaning==
+===Data Cleaning===
 * Removed any duplicate genes.
 ** There were no duplicates.
 * Converted raw counts for each gene expression to counts per million (cpm).
