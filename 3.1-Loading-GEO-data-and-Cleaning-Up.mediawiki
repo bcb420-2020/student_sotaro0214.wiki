@@ -19,40 +19,23 @@ Isserlin, R. (2020 Jan 28). Lecture 4 - Exploring the data and basics of Normali
 (Image used is retrieved from instructor Ruth Isserlin's docker hub:
 https://hub.docker.com/r/risserlin/bcb420-base-image)
 ===Data Retrieval===
-* Using Biobase and GEOquery to retrieve GEOdata from GSE94335.
-** R code used is adapted from Dr.Steipe's RPR exercises associated with the notes.
+* Used Biobase and GEOquery to retrieve GEOdata from GSE94335.
+** R code used is adapted from the lecture 4 notes.
 * What is the data about?
-** Transcriptome of airway smooth muscle (ASM) cells after glucocorticoid stimulation on fatal asthma and non-asthma individuals.
-** Control is a vehicle control where DMSO is used instead of glucocorticoid.
-** Glucocorticoid is a common medication for asthma, but at times, the treatment does not work.
-** In order to understand the physiological basis, the authors wanted to observe the differences between transcriptomic profiles of ASM in asthma and non-asthma individuals.
-** They found that ASM cells have distinct gene expression profiles upon glucocorticoid stimulation, in both asthma and non-asthma individuals.
+** Transcriptome of human iPSC-derived macrophages(iPSC-DM) with or without KLF-1 activation. 
+** Macrophages in the Erythroblastic Island(EI) niche enhances proliferation and differentiation of red blood cells.
+*** iPSC-DM is an EI-niche like macrophages.
+** KLF-1 is a transcription factor and upon induced KLF-1, we see more enhancement of erythrocytes.
+** In order to understand the mechanism, the authors wanted to observe the differences between transcriptomic profiles of iPSC-DMs with or without KLF-1 induction.
+*** Used tamoxifen to induce KLF-1.
+** They found that upon KLF-1 induction, 3 secreted factors are involved in the production of RBCs in EI.
+*** ANGPTL7, IL-33 and SERPINB2
 
-
-===Installation===
-* Downloaded and installed Docker Toolbox from the website, following instructions carefully.
-** https://docs.docker.com/toolbox/toolbox_install_windows/
-* Typed command: 'docker run hello-world' into the terminal to make sure Docker was installed successfully.
-
-===Creating Image and Container on Docker===
-* The procedures below are based on: https://docker-curriculum.com/#webapps-with-docker, authored by Prakhar Srivastav.
-* Created new directory for project.
-** Documents/BCB420/initial_assignment
-* Opened Docker Quickstart Terminal
-* Using the Dockerfile posted on the course github, built an image.
-** Placed the Dockerfile into the initial_assignment directory.
-** Command: 'docker build ./'
-** Removed file extension from Dockerfile.txt because Docker won't be able to recognize the Dockerfile for docker build.
 
 ==Result==
-* Successfully downloaded and installed docker.
-* docker build is stuck at installation for 'R.oo' and did not proceed or terminate.
 
 ==Conclusion==
-In conclusion, Docker was properly installed and was verified using a default docker run command. An image was attempted to be created based on the Dockerfile on the course github, which took a lot of time, but was not successful. Therefore, the container was also not built properly.
+In conclusion, 
 
 ==Outlook for next tasks==
-* Fix problem with creating image and it being stuck at 'R.oo' installation stage.
-* Try to build a different image with different versions.
-* Try to run rstudio via localhost, as shown during lecture.
-** Use Rocker: https://www.rocker-project.org/
+* 
