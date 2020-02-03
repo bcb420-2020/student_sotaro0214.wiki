@@ -3,11 +3,9 @@ Load and clean GEO data set of GSE94335 using R, for downstream differential gen
 
 ==Estimated Duration==
 Estimate: 50 min<br>
-Actual:  min 
+Actual: 90 min 
 
 ==Material Followed==
-Steipe, B. (2017 Aug 15). Chapter 9 Wiki - GEO2R[Lecture Note]. Retrieved from: https://bcb420-2020.github.io/Bioinfo_Basics/de-genes.html#geo2r.
-
 Isserlin, R. (2020 Jan 21). Assignment #1[Assignment Handout]. Retrieved from: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#Select_an_Expression_Data_Set.
 
 Isserlin, R. (2020 Jan 22). Lecture 3 - Expression Data[Lecture Note]. Retrieved from: https://risserlin.github.io/BCB420-lectures-public/lecture3_expression_analysis.html#1.
@@ -31,11 +29,19 @@ https://hub.docker.com/r/risserlin/bcb420-base-image)
 ** They found that upon KLF-1 induction, 3 secreted factors are involved in the production of RBCs in EI.
 *** ANGPTL7, IL-33 and SERPINB2
 
+==Data Cleaning==
+* Removed any duplicate genes.
+** There were no duplicates.
+* Converted raw counts for each gene expression to counts per million (cpm).
+* Filtered down by removing genes that don't have at least 1 cpm for 4 samples.
+** The filtered out genes are the ones considered to have no contribution to the analysis.
 
 ==Result==
+* Started the data preparation with 60675 genes.
+* Ended with 13872 genes post-filtration.
 
 ==Conclusion==
-In conclusion, 
+In conclusion, the GEO data set was successfully retrieved using GEOquery, and any outlier genes with barely and expression in the samples were removed. Upon filtration, the number of genes that will undergo analysis has decreased from 60675 to 13872 genes.
 
 ==Outlook for next tasks==
-* 
+* Normalize the data.
