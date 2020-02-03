@@ -26,6 +26,9 @@ https://hub.docker.com/r/risserlin/bcb420-base-image)
 ** Control is a vehicle control where DMSO is used instead of glucocorticoid.
 ** Glucocorticoid is a common medication for asthma, but at times, the treatment does not work.
 ** In order to understand the physiological basis, the authors wanted to observe the differences between transcriptomic profiles of ASM in asthma and non-asthma individuals.
+** They found that ASM cells have distinct gene expression profiles upon glucocorticoid stimulation, in both asthma and non-asthma individuals.
+
+
 ===Installation===
 * Downloaded and installed Docker Toolbox from the website, following instructions carefully.
 ** https://docs.docker.com/toolbox/toolbox_install_windows/
