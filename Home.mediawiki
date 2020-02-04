@@ -10,7 +10,7 @@ Welcome to the student_sotaro0214's wiki!
 
 =Journal Entries=
 ==Differential Expression Analysis==
-[[3.1 Loading GEO data and Preparation for Analysis]] <br>
+[[3.1 Loading GEO data and Cleaning Up]] <br>
 [[3.2 Normalization]]
 
 ==Course Prep Series==
