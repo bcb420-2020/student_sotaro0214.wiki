@@ -5,10 +5,15 @@ Normalize the data set of GSE94335 using R, for downstream differential gene ana
 Estimate: 60 min<br>
 Actual: 100 min 
 
-==Material Followed==
+==Materials Followed==
+* The code used in my markdown notebook was derived following these references.
+
+Holts, Y. (n.d.) Split base R plot window with layout(). Retrieved from: https://www.r-graph-gallery.com/75-split-screen-with-layout.html.
+
 Isserlin, R. (2020 Jan 21). Assignment #1[Assignment Handout]. Retrieved from: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#Select_an_Expression_Data_Set.
 
 Isserlin, R. (2020 Jan 28). Lecture 4 - Exploring the data and basics of Normalization[Lecture Note]. Retrieved from: https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html#1.
+
 
 
 ==Procedure==
@@ -23,10 +28,11 @@ https://hub.docker.com/r/risserlin/bcb420-base-image)
 
 ==Result==
 * Data is roughly normal distribution.
-
+* Very little dispersion based on tagwise and common dispersions, MDS, and Mean-Variance Plot.
+* Sample A could be an outlier as shown on the MDS plot.
 
 ==Conclusion==
-In conclusion, the GEO data set was successfully retrieved using GEOquery, and any outlier genes with barely and expression in the samples were removed. Upon filtration, the number of genes that will undergo analysis has decreased from 60675 to 13872 genes.
+In conclusion, the data was successfully normalized; however, the change after normalization did not affect the data as much as I had expected. 
 
 ==Outlook for next tasks==
-* Normalize the data.
+* 
