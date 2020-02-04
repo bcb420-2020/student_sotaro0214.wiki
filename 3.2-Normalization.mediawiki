@@ -35,4 +35,4 @@ https://hub.docker.com/r/risserlin/bcb420-base-image)
 In conclusion, the data was successfully normalized; however, the change after normalization did not affect the data as much as I had expected. 
 
 ==Outlook for next tasks==
-* 
+* Use the prepared data to begin the differential expression analysis.
