@@ -22,3 +22,6 @@ Welcome to the student_sotaro0214's wiki!
 [[2.2 Set up R to work with it]]<br>
 =Insights!=
 
+=Assignments=
+==A1==
+Link to html notebook: https://github.com/bcb420-2020/student_sotaro0214/blob/master/A1.html
