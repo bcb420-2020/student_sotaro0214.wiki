@@ -3,7 +3,7 @@ Normalize the data set of GSE94335 using R, for downstream differential gene ana
 
 ==Estimated Duration==
 Estimate: 60 min<br>
-Actual:  min 
+Actual: 100 min 
 
 ==Material Followed==
 Isserlin, R. (2020 Jan 21). Assignment #1[Assignment Handout]. Retrieved from: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#Select_an_Expression_Data_Set.
