@@ -1,5 +1,5 @@
 '''1. What sort of data is it? What sort of information does it offer us?'''<br>
-SIGNOR stands for The SIGnaling Network Open Resource, and annotates biological entities, including genes (human, mouse, rat), and its respective proteins based on the network of genes/proteins they are associated with. Therefore, it provides us with what function a gene product is associated with, along with what it targets and is regulated by, through binary relationships. SIGNOR also allows us to view a simple network mapping of a gene and all its interacting genes.
+SIGNOR stands for The SIGnaling Network Open Resource, and annotates biological entities, including genes (human, mouse, rat), and its respective proteins based on the network of genes/proteins they are associated with. Therefore, it provides us with what function a gene product is associated with, along with what it targets and is regulated by, through binary relationships. SIGNOR also allows us to view a simple network mapping of a gene and all its interacting genes. It also provides how many relations the entity has to other biological entities.
 
 '''2. When and where was is published?'''<br>
 The original data was published in 2016 on the paper [https://www.ncbi.nlm.nih.gov/pubmed/26467481 SIGNOR: a database of causal relationships between biological entities.], on Nucleic Acids Research.
