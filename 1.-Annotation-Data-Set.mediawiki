@@ -1,0 +1,18 @@
+'''1. What sort of data is it? What sort of information does it offer us?'''
+SIGNOR stands for The SIGnaling Network Open Resource, and annotates biological entities, including genes (human, mouse, rat), and its respective proteins based on the network of genes/proteins they are associated with. Therefore, it provides us with what function a gene product is associated with, along with what it targets and is regulated by, through binary relationships. SIGNOR also allows us to view a simple network mapping of a gene and all its interacting genes.
+
+'''2. When and where was is published?'''
+The original data was published in 2016 on the paper [https://www.ncbi.nlm.nih.gov/pubmed/26467481 SIGNOR: a database of causal relationships between biological entities.], on Nucleic Acids Research.
+
+'''3. Is this annotation set updated regularly or is it a static source?'''
+It is rarely updated, with the first update to SIGNOR 2.0 just this year in 2020. So it is relatively static. This is most likely because the annotations are manually updated, as stated in their [https://www.ncbi.nlm.nih.gov/pubmed/31665520 recent paper].
+
+'''4. Where can I find this data'''
+The entire data set is available through their [https://signor.uniroma2.it/ website].
+
+'''5. How is the data formatted and released? Does it exist in some sort of standard file format?'''
+The entire data set is formatted in either TSV (tab-separated values) or XLS. TSV is easier to manipulate and work with through coding, but XLS is easier to view.
+There is also an attempt at formatting the data as causalTab, which is still at the beta-version stage. causalTab is a format that is specialized in depicting causal relationships.
+
+'''6. What identifiers are associated with these annotations?'''
+SIGNOR is associated with UniProt, GeneCards, and mentha; however, the primary ID is based on UniProt ID.
