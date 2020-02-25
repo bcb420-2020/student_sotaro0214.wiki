@@ -11,8 +11,9 @@ Welcome to the student_sotaro0214's wiki!
 =Journal Entries=
 
 ==Homeworks==
-[[4.1 SIGNOR]] <br>
-[[4.2 Gene Set Enrichment Analysis Tools]]
+[[4.3 g:Profiler]]<br>
+[[4.2 Gene Set Enrichment Analysis Tools]] <br>
+[[4.1 SIGNOR]]
 
 ==Differential Expression Analysis==
 [[3.1 Loading GEO data and Cleaning Up]] <br>
