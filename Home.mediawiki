@@ -12,7 +12,7 @@ Welcome to the student_sotaro0214's wiki!
 
 ==Homeworks==
 [[4.1 SIGNOR]] <br>
-[[4.2 Gene Set Enrichment Analysis Tools and g:Profiler]]
+[[4.2 Gene Set Enrichment Analysis Tools]]
 
 ==Differential Expression Analysis==
 [[3.1 Loading GEO data and Cleaning Up]] <br>
