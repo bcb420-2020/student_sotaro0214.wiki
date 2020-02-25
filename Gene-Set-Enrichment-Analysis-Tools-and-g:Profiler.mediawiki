@@ -1,0 +1,38 @@
+==Objective==
+Read and understand about the current gene set enrichment analysis methods/tools, g:Profiler in particular. 
+
+==Estimated Duration==
+Estimate: 45 min<br>
+Actual:  min 
+
+==Procedure==
+* Read two papers on gene set enrichment analysis. [1,2]
+
+==Result==
+* Geistlinger paper:
+** Compared 10 different enrichment methods, identifying differences in runtime and how applicable they are to rna-seq datasets.
+*** ORA, GLOBALTEST, GSEA, SAFE, GSA, SAMGS, ROAST, CAMERA, PADOG, GSVA
+*** Tools have been developed based on interpreting microarray data, but the field is shifting from the use of microarray to rna-seq data.
+**** We need a gold standard for benchmarking the enrichment analysis as we apply these tools for rna-seq experiments.
+** Benchmarks were set based on TCGA(RNA-seq) and KEGG(microarray).
+** Produced an R package (GSEABenchmarkeR) for benchmark framework to assess the different methods.
+*** Assesses runtime, statistical significance, phenotype relevance.
+** Methods can be directly applied to rna-seq data as long as the data are raw read counts or TPMs with Variance Statistical Transformation and same t-like statistics applied as in microarray data.
+** Runtimes:
+*** Simple parametric tests take only seconds to complete.
+*** Computationally intensive permutation methods take minutes to complete.
+*** If incorporated differential expression methods specifically for RNA-seq, significantly increased runtime without making a difference to results.
+** Competitive methods (compares a gene set to a background set of genes that are not in the gene set) rank relevant gene sets higher than self-contained methods (assesses differential expression without comparing to a background).
+** Analysis was based on cancer gene sets so should be replicated on different data sets.
+* g:Profiler paper:
+** 
+==Conclusion==
+In conclusion, the GEO data set was successfully retrieved using GEOquery, and any outlier genes with barely and expression in the samples were removed. Upon filtration, the number of genes that will undergo analysis has decreased from 60675 to 13872 genes.
+
+==Outlook for next tasks==
+* Normalize the data.
+
+==References==
+Reimand ''et al.'' (2007). g:Profile – a web-based toolset for functional profiling of gene lists from large-scale experiments. ''Nucleic Acids Res''. 35: W193-200. doi: 10.1093/nar/gkm226.
+
+Geistlinger ''et al.'' (2020). Toward a gold standard for benchmarking gene set enrichment analysis. ''Brief Bioinform''. bbz158. doi: 10.1093/bib/bbz158.
