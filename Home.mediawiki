@@ -9,6 +9,11 @@ Welcome to the student_sotaro0214's wiki!
 '''E-mail''': sotaro.hirai@mail.utoronto.ca
 
 =Journal Entries=
+
+==Homeworks==
+[[SIGNOR]]
+[[Gene Set Enrichment Analysis Tools and g:Profiler]]
+
 ==Differential Expression Analysis==
 [[3.1 Loading GEO data and Cleaning Up]] <br>
 [[3.2 Normalization]]
@@ -25,6 +30,3 @@ Welcome to the student_sotaro0214's wiki!
 =Assignments=
 ==A1==
 Link to html notebook: https://bcb420-2020.github.io/student_sotaro0214/A1.html
-
-=Homeworks=
-[[SIGNOR]]
