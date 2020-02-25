@@ -1,12 +1,14 @@
+Github had an issue of saving the page so I typed up most of the journal entry in Word prior to copy-pasting it here.
+
 ==Objective==
-Read and understand about the current gene set enrichment analysis methods/tools, g:Profiler in particular. 
+Read and understand about the current gene set enrichment analysis methods/tools and how they compare to each other, to set a benchmark.
 
 ==Estimated Duration==
 Estimate: 45 min<br>
-Actual:  min 
+Actual: 45 min 
 
 ==Procedure==
-* Read two papers on gene set enrichment analysis. [1,2]
+* Read Gerstlinger paper on gene set enrichment analysis. [1]
 
 ==Result==
 * Geistlinger paper:
@@ -24,15 +26,9 @@ Actual:  min
 *** If incorporated differential expression methods specifically for RNA-seq, significantly increased runtime without making a difference to results.
 ** Competitive methods (compares a gene set to a background set of genes that are not in the gene set) rank relevant gene sets higher than self-contained methods (assesses differential expression without comparing to a background).
 ** Analysis was based on cancer gene sets so should be replicated on different data sets.
-* g:Profiler paper:
-** 
-==Conclusion==
-In conclusion, the GEO data set was successfully retrieved using GEOquery, and any outlier genes with barely and expression in the samples were removed. Upon filtration, the number of genes that will undergo analysis has decreased from 60675 to 13872 genes.
 
-==Outlook for next tasks==
-* Normalize the data.
+==Conclusion==
+In conclusion, methods and tools originally developed for microarray data can be continually applied to rna-seq data; however, additional differential expression analysis for rna-seq data could be computationally expensive, without providing further insights. In terms of runtime, methods that use simple parametric methods are much faster than those that use computationally exhaustive permutation methods. Furthermore, competitive methods consistently rank relevant gene sets higher than other gene sets, compared to self-contained methods, for cancer data sets.
 
 ==References==
 1. Geistlinger ''et al.'' (2020). Toward a gold standard for benchmarking gene set enrichment analysis. ''Brief Bioinform''. bbz158. doi: 10.1093/bib/bbz158.
-
-2. Reimand ''et al.'' (2007). g:Profile – a web-based toolset for functional profiling of gene lists from large-scale experiments. ''Nucleic Acids Res''. 35: W193-200. doi: 10.1093/nar/gkm226.
