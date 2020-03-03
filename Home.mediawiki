@@ -16,8 +16,10 @@ Welcome to the student_sotaro0214's wiki!
 [[4.1 SIGNOR]]
 
 ==Differential Expression Analysis==
+[[3.3 Differential Expression and Preliminary ORA]] <br>
+[[3.2 Normalization]] <br>
 [[3.1 Loading GEO data and Cleaning Up]] <br>
-[[3.2 Normalization]]
+
 
 ==Course Prep Series==
 [[1.2 Introduction to Docker]] <br>
