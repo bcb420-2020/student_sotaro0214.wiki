@@ -3,7 +3,7 @@ Take the normalized data set from A1 and rank genes based on differential expres
 
 ==Estimated Duration==
 Estimate: 180 min<br>
-Actual:  min 
+Actual: 360 min 
 
 ==Materials Followed==
 * The code used in my markdown notebook was derived following these references.
@@ -32,10 +32,12 @@ https://hub.docker.com/r/risserlin/bcb420-base-image)
 * Generated a list of genes that are upregulated/downregulated, that passed the threshold of 0.01.
 
 ==ORA== 
-* Used g:Profiler
+* Used g:Profiler to perform ORA on upregulated genes and downregulated genes.
+
 ==Result==
+* There were a total of 1337 genes that passes the cutoff, found to be differentially expressed.
+* Upregulated genes were involved key processes such as immune processes, cell-cell adhesion, cell communication.
+* Downregulated genes were involved in regulation of CD4 T cell.
 
 ==Conclusion==
-In conclusion, the data was successfully normalized; however, the change after normalization did not affect the data as much as I had expected. 
-
-==Outlook for next tasks==
+In conclusion, the genes that were found to be involved in KLF-1+ macrophages are consistent with the original paper, being involved in the maturation of erythrocytes, as well as being resident in erythroblastic islands, explaining that these macrophages are not involved in CD4 T cell regulation.
