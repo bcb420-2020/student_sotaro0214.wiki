@@ -10,9 +10,11 @@ Actual:  min
 
 Holts, Y. (n.d.) Split base R plot window with layout(). Retrieved from: https://www.r-graph-gallery.com/75-split-screen-with-layout.html.
 
-Isserlin, R. (2020 Jan 21). Assignment #1[Assignment Handout]. Retrieved from: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#Select_an_Expression_Data_Set.
+Isserlin, R. (2020 Feb 4). Lecture 5 - Differential Expression. Retrieved from: https://risserlin.github.io/BCB420-lectures-public/lecture5_differential_expression.html.
 
 Isserlin, R. (2020 Jan 28). Lecture 4 - Exploring the data and basics of Normalization[Lecture Note]. Retrieved from: https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html#1.
+
+Isserlin, R. (2020 Feb 23). Lecture 6 - Annotation Dataset and INtro to Pathway analysis. Retrieved from: https://risserlin.github.io/BCB420-lectures-public/lecture6_annotation_resources_and_prelim_ORA.html.
 
 
 
@@ -20,6 +22,17 @@ Isserlin, R. (2020 Jan 28). Lecture 4 - Exploring the data and basics of Normali
 (Image used is retrieved from instructor Ruth Isserlin's docker hub:
 https://hub.docker.com/r/risserlin/bcb420-base-image)
 
+==Differential Expression Analysis==
+* Loaded normalized data set from previous assignment.
+* Created heatmap (without any cutoffs).
+* Calculated p-values for differential expression, linear modelling based on treatments.
+** Applied Multiple Hypothesis Testing with  to adjust p-values.
+* Set p-value threshold to 0.01.
+* Created a heatmap, taking into account the threshold for p-value.
+* Generated a list of genes that are upregulated/downregulated, that passed the threshold of 0.01.
+
+==ORA== 
+* Used g:Profiler
 ==Result==
 
 ==Conclusion==
