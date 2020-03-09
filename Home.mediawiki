@@ -11,6 +11,7 @@ Welcome to the student_sotaro0214's wiki!
 =Journal Entries=
 
 ==Homeworks==
+[[4.4 GSEA]]<br>
 [[4.3 g:Profiler]]<br>
 [[4.2 Gene Set Enrichment Analysis Tools]] <br>
 [[4.1 SIGNOR]]
