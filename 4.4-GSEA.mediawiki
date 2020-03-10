@@ -3,7 +3,7 @@ Practice using GSEA by performing a preranked analysis.
 
 ==Estimated Duration==
 Estimate: 60 min<br>
-Actual: 39 min so far
+Actual: 50 min
 
 ==Procedure==
 * Download the GSEA software: https://www.gsea-msigdb.org/gsea
@@ -18,8 +18,32 @@ Actual: 39 min so far
 
 
 ==Result==
-==Conclusion==
+1. Explain the reasons for using each of the above parameters.<br>
+For the gene set size, it ignores any geneset that has less than 15 genes and more than 200 genes. We set it to these values because we want a specific geneset that isn’t too broad in biological context. We use geneset permutation because we have less than 7 samples in any phenotype (as suggested in the GSEA User guide). We only want GO bp terms because we want to focus on what biological processes our ranked genes are likely involved with, instead of specific pathways.
 
+2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:<br>
+Mesenchymal: Regulation of cellular response to growth factor stimulus<br>
+Immunoreactive: Mitochondrial gene expression<br>
+i.What is its pvalue, ES, NES and FDR associated with it.<br>
+* Mesenchymal
+** P-value < 0.001
+** ES = 0.76
+** NES = 2.26
+** FDR < 0.001
+* Immunoreactive
+** P-value < 0.001
+** ES = -0.71
+** NES = -2.60
+** FDR < 0.001
+ii. How many genes in its leading edge?<br>
+Mesenchymal: 174<br>
+Immunoreactive: 127<br>
+iii. What is the top gene associated with this geneset.<br>
+Mesenchymal: FBN1<br>
+Immunoreactive: GARS<br>
+
+==Conclusion==
+In conclusion, GSEA was successfully carried out, discovering that our pre-ranked gene list is enriched with geneset "Regulation of cellular response to growth factor stimulus" for the Mesenchymal subtype and "Mitochondrial gene expression" for the Immunoreactive subtype. Furthermore, the top gene associated with the Mesenchymal subtype genes is FBN1 and the Immunoreactive subtyp genes is GARS.
 
 ==References==
 Subramanian et al. (2005). Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. PNAS. 102(43): 15545-15550. 
