@@ -1,0 +1,35 @@
+==Objective==
+Take the ranked gene list from A2 to perform a nonthresholded gene set enrichment analysis and visualize the enrichment map on cytoscape for interpretation.
+
+==Estimated Duration==
+Estimate: 5 hours<br>
+Actual:  min (so far) 
+
+==Materials Followed==
+* The code used in my markdown notebook was derived following these references.
+
+Holts, Y. (n.d.) Split base R plot window with layout(). Retrieved from: https://www.r-graph-gallery.com/75-split-screen-with-layout.html.
+
+Isserlin, R. (2020 Feb 4). Lecture 5 - Differential Expression. Retrieved from: https://risserlin.github.io/BCB420-lectures-public/lecture5_differential_expression.html.
+
+Isserlin, R. (2020 Jan 28). Lecture 4 - Exploring the data and basics of Normalization[Lecture Note]. Retrieved from: https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html#1.
+
+Isserlin, R. (2020 Feb 23). Lecture 6 - Annotation Dataset and INtro to Pathway analysis. Retrieved from: https://risserlin.github.io/BCB420-lectures-public/lecture6_annotation_resources_and_prelim_ORA.html.
+
+
+
+==Procedure==
+(Image used is retrieved from instructor Ruth Isserlin's docker hub:
+https://hub.docker.com/r/risserlin/bcb420-base-image)
+
+===Non-thresholded Gene Set Enrichment Analysis===
+* Exported upregulated and downregulated gene list along with their ranks.
+* 
+
+======
+* 
+==Result==
+* 
+
+==Conclusion==
+
