@@ -17,6 +17,7 @@ Welcome to the student_sotaro0214's wiki!
 [[4.1 SIGNOR]]
 
 ==Differential Expression Analysis==
+[[3.4 Data set Pathway and Network Analysis]] <br>
 [[3.3 Differential Expression and Preliminary ORA]] <br>
 [[3.2 Normalization]] <br>
 [[3.1 Loading GEO data and Cleaning Up]] <br>
