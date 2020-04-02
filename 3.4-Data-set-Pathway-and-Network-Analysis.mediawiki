@@ -32,14 +32,14 @@ https://hub.docker.com/r/risserlin/bcb420-base-image)
 ===Create Enrichment Map from GSEA results using Cytoscape===
 * Import the results using Enrichment Map App inside Cytoscape.
 * Set FDR q-value cutoff to 0.1 (adjusted since 0.01 did not allow any to pass).
-** Allowed < 30 terms on the map, so also created map using 0.2.
+** Allowed < 30 terms on the map, so recreated map using p-value cutoff 0.05.
 * Check Filter genes by expressions.
 * Keep the number of edges connectivity slider at the center.
 ** If network is too dense or too sparse, adjust accordingly with this slider.
 * Annotated using AutoAnnotate App.
-** For FDR q-value cutoff 0.1, used default MCL Cluster and Word Cloud Adjacent Words, using quick start.
-** For FDR q-value cutoff 0.2, used Community Cluster (GLay) which does not use edge weights, and Word Cloud Adjacent Words.
+** Used Community Cluster with Word Cloud: Adjacent Words.
 *** MCL did not work and other methods were not as informative as Community Cluster.
+
 ==Result==
 * 
 
