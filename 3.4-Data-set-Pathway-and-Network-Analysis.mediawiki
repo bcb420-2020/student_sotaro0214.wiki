@@ -3,19 +3,13 @@ Take the ranked gene list from A2 to perform a nonthresholded gene set enrichmen
 
 ==Estimated Duration==
 Estimate: 5 hours<br>
-Actual:  min (so far) 
+Actual: 10 hours
 
 ==Materials Followed==
-* The code used in my markdown notebook was derived following these references.
-
-Holts, Y. (n.d.) Split base R plot window with layout(). Retrieved from: https://www.r-graph-gallery.com/75-split-screen-with-layout.html.
-
-Isserlin, R. (2020 Feb 4). Lecture 5 - Differential Expression. Retrieved from: https://risserlin.github.io/BCB420-lectures-public/lecture5_differential_expression.html.
-
-Isserlin, R. (2020 Jan 28). Lecture 4 - Exploring the data and basics of Normalization[Lecture Note]. Retrieved from: https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html#1.
-
+* The code and protocol used in my markdown notebook was derived following these references.
 Isserlin, R. (2020 Feb 24). Lecture 7 - Recap and GSEA. Retrieved from: https://risserlin.github.io/BCB420-lectures-public/lecture7_review_intro_to_GSEA.html.
 
+Reimand J, Isserlin R, et al. (n.d.) Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA and Enrichment Map in Cytoscape. Retrieved from: https://cytoscape.org/cytoscape-tutorials/protocols/enrichmentmap-pipeline
 
 
 ==Procedure==
@@ -39,9 +33,21 @@ https://hub.docker.com/r/risserlin/bcb420-base-image)
 * Annotated using AutoAnnotate App.
 ** Used Community Cluster with Word Cloud: Adjacent Words.
 *** MCL did not work and other methods were not as informative as Community Cluster.
+* Subset the EM by selecting the clusters with >3 terms in it.
 
 ==Result==
-* 
+===Enrichment Map===
+* 153 Nodes, 827 edges
+* 5 largest annotated clusters:
+** ion homeostasis transport
+** activation neutrophil immune
+** cell morphogenesis differentiation
+** inflammatory response oxygen
+** regulation phosphorylation activity
+
+===Post Analysis===
+* The signature data set of erythrocyte differentiation was highly connected to terms from our dataset.
+** Suggests how our analysis was in line with the original publication.
 
 ==Conclusion==
-
+In conclusion, analysis was successful in that the results supported the findings made in the original publication, although not statistically significant. 
