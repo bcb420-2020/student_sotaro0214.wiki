@@ -14,7 +14,7 @@ Isserlin, R. (2020 Feb 4). Lecture 5 - Differential Expression. Retrieved from: 
 
 Isserlin, R. (2020 Jan 28). Lecture 4 - Exploring the data and basics of Normalization[Lecture Note]. Retrieved from: https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html#1.
 
-Isserlin, R. (2020 Feb 23). Lecture 6 - Annotation Dataset and INtro to Pathway analysis. Retrieved from: https://risserlin.github.io/BCB420-lectures-public/lecture6_annotation_resources_and_prelim_ORA.html.
+Isserlin, R. (2020 Feb 24). Lecture 7 - Recap and GSEA. Retrieved from: https://risserlin.github.io/BCB420-lectures-public/lecture7_review_intro_to_GSEA.html.
 
 
 
@@ -24,10 +24,14 @@ https://hub.docker.com/r/risserlin/bcb420-base-image)
 
 ===Non-thresholded Gene Set Enrichment Analysis===
 * Exported upregulated and downregulated gene list along with their ranks.
-* 
+* Use GSEA for non-thresholded analysis with the following parameters:
+** genesets from Bader lab (April 2020, GO biological pathways and no IEA)
+*** We don't want anything inferred and only want GO terms with experimental data.
+* Run GSEA.
 
-======
-* 
+===Create Enrichment Map from GSEA results using Cytoscape===
+* Import the results using Enrichment Map App inside Cytoscape
+
 ==Result==
 * 
 
