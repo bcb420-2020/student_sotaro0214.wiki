@@ -16,7 +16,7 @@ Welcome to the student_sotaro0214's wiki!
 [[4.2 Gene Set Enrichment Analysis Tools]] <br>
 [[4.1 SIGNOR]]
 
-==Differential Expression Analysis==
+==Assignment Entries: Differential Expression Analysis==
 [[3.4 Data set Pathway and Network Analysis]] <br>
 [[3.3 Differential Expression and Preliminary ORA]] <br>
 [[3.2 Normalization]] <br>
@@ -30,8 +30,3 @@ Welcome to the student_sotaro0214's wiki!
 ==R Basics Series==
 [[2.1 Installing R and Rstudio]]<br>
 [[2.2 Set up R to work with it]]<br>
-=Insights!=
-
-=Assignments=
-==A1==
-Link to html notebook: https://bcb420-2020.github.io/student_sotaro0214/A1.html
